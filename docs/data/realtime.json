@@ -1,11 +1,120 @@
 {
-  "update_time": "2026-12-03 04:24",
+  "update_time": "2026-12-03 06:03",
   "market_status": "休市",
   "sentiment": "中性",
-  "limit_up_count": 0,
+  "limit_up_count": 78,
   "limit_down_count": 0,
   "indices": [],
-  "hot_sectors": [],
-  "dragon_stocks": [],
-  "opportunities": []
+  "hot_sectors": [
+    {
+      "name": "化学制品",
+      "count": 20,
+      "total_amount": "72.01亿"
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "count": 7,
+      "total_amount": "137.80亿"
+    },
+    {
+      "name": "化学原料",
+      "count": 6,
+      "total_amount": "27.12亿"
+    },
+    {
+      "name": "通用设备",
+      "count": 4,
+      "total_amount": "36.43亿"
+    },
+    {
+      "name": "数字经济",
+      "count": 4,
+      "total_amount": "21.17亿"
+    }
+  ],
+  "dragon_stocks": [
+    {
+      "name": "常山北明",
+      "code": "000158",
+      "change": "+9.99%",
+      "amount": "62.74亿"
+    },
+    {
+      "name": "神州数码",
+      "code": "000034",
+      "change": "+10.01%",
+      "amount": "49.29亿"
+    },
+    {
+      "name": "中船特气",
+      "code": "688146",
+      "change": "+20.00%",
+      "amount": "41.89亿"
+    },
+    {
+      "name": "深圳华强",
+      "code": "000062",
+      "change": "+9.87%",
+      "amount": "31.56亿"
+    },
+    {
+      "name": "多氟多",
+      "code": "002407",
+      "change": "+10.01%",
+      "amount": "27.61亿"
+    },
+    {
+      "name": "利欧股份",
+      "code": "002131",
+      "change": "+10.00%",
+      "amount": "25.38亿"
+    },
+    {
+      "name": "金牛化工",
+      "code": "600722",
+      "change": "+10.03%",
+      "amount": "15.90亿"
+    },
+    {
+      "name": "建设工业",
+      "code": "002265",
+      "change": "+9.98%",
+      "amount": "14.13亿"
+    },
+    {
+      "name": "荣联科技",
+      "code": "002642",
+      "change": "+10.04%",
+      "amount": "11.98亿"
+    },
+    {
+      "name": "广电运通",
+      "code": "002152",
+      "change": "+9.96%",
+      "amount": "11.14亿"
+    }
+  ],
+  "opportunities": [
+    {
+      "name": "打板机会",
+      "stock": "常山北明 000158",
+      "entry": "强势涨停，关注明日溢价",
+      "risk": "高",
+      "potential": "涨停溢价"
+    },
+    {
+      "name": "打板机会",
+      "stock": "神州数码 000034",
+      "entry": "强势涨停，关注明日溢价",
+      "risk": "高",
+      "potential": "涨停溢价"
+    },
+    {
+      "name": "打板机会",
+      "stock": "中船特气 688146",
+      "entry": "强势涨停，关注明日溢价",
+      "risk": "高",
+      "potential": "涨停溢价"
+    }
+  ]
 }
