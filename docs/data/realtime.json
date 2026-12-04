@@ -1,136 +1,27 @@
 {
-  "update_time": "2026-12-04 02:05",
+  "update_time": "2026-12-04 02:27",
   "market_status": "休市",
-  "sentiment": "偏强",
-  "limit_up_count": 35,
+  "sentiment": "中性",
+  "limit_up_count": 0,
   "limit_down_count": 0,
   "indices": [
     {
       "name": "上证指数",
-      "price": "3673.49",
-      "change": 0.26
+      "price": "3668.67",
+      "change": 0.13
     },
     {
       "name": "深证成指",
-      "price": "11121.08",
-      "change": 0.78
+      "price": "11067.21",
+      "change": 0.29
     },
     {
       "name": "创业板",
-      "price": "2492.71",
-      "change": 1.14
+      "price": "2475.7",
+      "change": 0.45
     }
   ],
-  "hot_sectors": [
-    {
-      "name": "汽车",
-      "count": 4,
-      "total_amount": "26.63亿"
-    },
-    {
-      "name": "半导体",
-      "count": 4,
-      "total_amount": "20.50亿"
-    },
-    {
-      "name": "通信",
-      "count": 3,
-      "total_amount": "18.02亿"
-    },
-    {
-      "name": "计算机设备",
-      "count": 2,
-      "total_amount": "20.02亿"
-    },
-    {
-      "name": "专用设备",
-      "count": 2,
-      "total_amount": "4.40亿"
-    }
-  ],
-  "dragon_stocks": [
-    {
-      "name": "东方海洋",
-      "code": "002086",
-      "change": "+10.09%",
-      "amount": "24.15亿"
-    },
-    {
-      "name": "中国长城",
-      "code": "000066",
-      "change": "+10.02%",
-      "amount": "18.64亿"
-    },
-    {
-      "name": "光洋股份",
-      "code": "002708",
-      "change": "+10.00%",
-      "amount": "13.45亿"
-    },
-    {
-      "name": "国芯科技",
-      "code": "688262",
-      "change": "+20.01%",
-      "amount": "12.93亿"
-    },
-    {
-      "name": "九安医疗",
-      "code": "002432",
-      "change": "+10.00%",
-      "amount": "10.61亿"
-    },
-    {
-      "name": "高新发展",
-      "code": "000628",
-      "change": "+9.99%",
-      "amount": "10.26亿"
-    },
-    {
-      "name": "科森科技",
-      "code": "603626",
-      "change": "+10.00%",
-      "amount": "9.28亿"
-    },
-    {
-      "name": "东信和平",
-      "code": "002017",
-      "change": "+9.99%",
-      "amount": "7.33亿"
-    },
-    {
-      "name": "北特科技",
-      "code": "603009",
-      "change": "+10.00%",
-      "amount": "6.57亿"
-    },
-    {
-      "name": "恒宝股份",
-      "code": "002104",
-      "change": "+10.03%",
-      "amount": "5.74亿"
-    }
-  ],
-  "opportunities": [
-    {
-      "name": "打板机会",
-      "stock": "东方海洋 002086",
-      "entry": "强势涨停，关注明日溢价",
-      "risk": "高",
-      "potential": "涨停溢价"
-    },
-    {
-      "name": "打板机会",
-      "stock": "中国长城 000066",
-      "entry": "强势涨停，关注明日溢价",
-      "risk": "高",
-      "potential": "涨停溢价"
-    },
-    {
-      "name": "打板机会",
-      "stock": "光洋股份 002708",
-      "entry": "强势涨停，关注明日溢价",
-      "risk": "高",
-      "potential": "涨停溢价"
-    }
-  ]
+  "hot_sectors": [],
+  "dragon_stocks": [],
+  "opportunities": []
 }
