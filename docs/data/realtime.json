@@ -1,133 +1,133 @@
 {
-  "update_time": "2026-12-10 23:42",
+  "update_time": "2026-12-11 16:34",
   "market_status": "休市",
-  "sentiment": "偏强",
-  "limit_up_count": 63,
+  "sentiment": "偏弱",
+  "limit_up_count": 61,
   "limit_down_count": 0,
   "indices": [
     {
       "name": "上证指数",
-      "price": "3652.71",
-      "change": 0.49
+      "price": "3629.1",
+      "change": -0.65
     },
     {
       "name": "深证成指",
-      "price": "10795.1",
-      "change": 1.2
+      "price": "10684.36",
+      "change": -1.03
     },
     {
       "name": "创业板",
-      "price": "2339.31",
-      "change": 1.52
+      "price": "2316.96",
+      "change": -0.96
     }
   ],
   "hot_sectors": [
     {
       "name": "消费",
-      "count": 13,
-      "total_amount": "69.66亿"
+      "count": 7,
+      "total_amount": "40.26亿"
     },
     {
-      "name": "通信",
-      "count": 5,
-      "total_amount": "46.58亿"
+      "name": "电力",
+      "count": 4,
+      "total_amount": "11.54亿"
     },
     {
-      "name": "通用设备",
+      "name": "包装印刷",
+      "count": 4,
+      "total_amount": "9.07亿"
+    },
+    {
+      "name": "IT服务Ⅱ",
       "count": 3,
-      "total_amount": "45.08亿"
+      "total_amount": "24.16亿"
     },
     {
-      "name": "汽车",
-      "count": 3,
-      "total_amount": "7.84亿"
-    },
-    {
-      "name": "房地产",
-      "count": 3,
-      "total_amount": "3.23亿"
+      "name": "医药",
+      "count": 2,
+      "total_amount": "20.77亿"
     }
   ],
   "dragon_stocks": [
     {
-      "name": "荣联科技",
-      "code": "002642",
-      "change": "+9.97%",
-      "amount": "44.23亿"
+      "name": "每日互动",
+      "code": "300766",
+      "change": "+20.00%",
+      "amount": "18.44亿"
     },
     {
-      "name": "中京电子",
-      "code": "002579",
-      "change": "+10.01%",
-      "amount": "32.41亿"
+      "name": "九安医疗",
+      "code": "002432",
+      "change": "+10.00%",
+      "amount": "18.11亿"
     },
     {
-      "name": "天娱数科",
-      "code": "002354",
-      "change": "+10.02%",
-      "amount": "26.88亿"
+      "name": "长虹美菱",
+      "code": "000521",
+      "change": "+10.06%",
+      "amount": "17.58亿"
     },
     {
-      "name": "会稽山",
-      "code": "601579",
-      "change": "+9.98%",
-      "amount": "23.04亿"
+      "name": "好当家",
+      "code": "600467",
+      "change": "+10.09%",
+      "amount": "15.47亿"
     },
     {
       "name": "冰山冷热",
       "code": "000530",
-      "change": "+10.05%",
-      "amount": "22.39亿"
+      "change": "+9.98%",
+      "amount": "13.82亿"
     },
     {
-      "name": "臻宝科技",
-      "code": "688797",
-      "change": "+20.00%",
-      "amount": "17.48亿"
+      "name": "红太阳",
+      "code": "000525",
+      "change": "+10.02%",
+      "amount": "13.43亿"
     },
     {
-      "name": "柯力传感",
-      "code": "603662",
+      "name": "东信和平",
+      "code": "002017",
+      "change": "+10.00%",
+      "amount": "13.39亿"
+    },
+    {
+      "name": "金健米业",
+      "code": "600127",
+      "change": "+10.00%",
+      "amount": "12.85亿"
+    },
+    {
+      "name": "浙大网新",
+      "code": "600797",
       "change": "+10.01%",
-      "amount": "15.43亿"
+      "amount": "11.34亿"
     },
     {
-      "name": "恒宝股份",
-      "code": "002104",
-      "change": "+10.03%",
-      "amount": "13.99亿"
-    },
-    {
-      "name": "二六三",
-      "code": "002467",
-      "change": "+10.06%",
-      "amount": "12.10亿"
-    },
-    {
-      "name": "北纬科技",
-      "code": "002148",
-      "change": "+10.05%",
-      "amount": "12.09亿"
+      "name": "桂林旅游",
+      "code": "000978",
+      "change": "+10.01%",
+      "amount": "9.46亿"
     }
   ],
   "opportunities": [
     {
       "name": "打板机会",
-      "stock": "荣联科技 002642",
+      "stock": "每日互动 300766",
       "entry": "强势涨停，关注明日溢价",
       "risk": "高",
       "potential": "涨停溢价"
     },
     {
       "name": "打板机会",
-      "stock": "中京电子 002579",
+      "stock": "九安医疗 002432",
       "entry": "强势涨停，关注明日溢价",
       "risk": "高",
       "potential": "涨停溢价"
     },
     {
       "name": "打板机会",
-      "stock": "天娱数科 002354",
+      "stock": "长虹美菱 000521",
       "entry": "强势涨停，关注明日溢价",
       "risk": "高",
       "potential": "涨停溢价"
