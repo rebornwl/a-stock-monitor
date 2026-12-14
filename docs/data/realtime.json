@@ -1,8 +1,8 @@
 {
-  "update_time": "2026-12-14 15:52",
+  "update_time": "2026-12-14 16:14",
   "market_status": "休市",
   "sentiment": "中性",
-  "limit_up_count": 0,
+  "limit_up_count": 53,
   "limit_down_count": 0,
   "indices": [
     {
@@ -21,7 +21,116 @@
       "change": 0.25
     }
   ],
-  "hot_sectors": [],
-  "dragon_stocks": [],
-  "opportunities": []
+  "hot_sectors": [
+    {
+      "name": "电力",
+      "count": 8,
+      "total_amount": "45.29亿"
+    },
+    {
+      "name": "汽车",
+      "count": 5,
+      "total_amount": "33.92亿"
+    },
+    {
+      "name": "通用设备",
+      "count": 3,
+      "total_amount": "40.42亿"
+    },
+    {
+      "name": "电网设备",
+      "count": 3,
+      "total_amount": "18.99亿"
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "count": 2,
+      "total_amount": "11.41亿"
+    }
+  ],
+  "dragon_stocks": [
+    {
+      "name": "东方海洋",
+      "code": "002086",
+      "change": "+10.03%",
+      "amount": "41.56亿"
+    },
+    {
+      "name": "五洲新春",
+      "code": "603667",
+      "change": "+10.00%",
+      "amount": "28.91亿"
+    },
+    {
+      "name": "浙江荣泰",
+      "code": "603119",
+      "change": "+9.99%",
+      "amount": "21.27亿"
+    },
+    {
+      "name": "二六三",
+      "code": "002467",
+      "change": "+10.08%",
+      "amount": "17.27亿"
+    },
+    {
+      "name": "西安饮食",
+      "code": "000721",
+      "change": "+9.96%",
+      "amount": "16.23亿"
+    },
+    {
+      "name": "一鸣食品",
+      "code": "605179",
+      "change": "+10.00%",
+      "amount": "11.87亿"
+    },
+    {
+      "name": "闽东电力",
+      "code": "000993",
+      "change": "+9.97%",
+      "amount": "10.91亿"
+    },
+    {
+      "name": "华电辽能",
+      "code": "600396",
+      "change": "+9.99%",
+      "amount": "10.20亿"
+    },
+    {
+      "name": "天创股份",
+      "code": "603608",
+      "change": "+9.57%",
+      "amount": "9.93亿"
+    },
+    {
+      "name": "云鼎科技",
+      "code": "000409",
+      "change": "+9.98%",
+      "amount": "9.84亿"
+    }
+  ],
+  "opportunities": [
+    {
+      "name": "打板机会",
+      "stock": "东方海洋 002086",
+      "entry": "强势涨停，关注明日溢价",
+      "risk": "高",
+      "potential": "涨停溢价"
+    },
+    {
+      "name": "打板机会",
+      "stock": "五洲新春 603667",
+      "entry": "强势涨停，关注明日溢价",
+      "risk": "高",
+      "potential": "涨停溢价"
+    },
+    {
+      "name": "打板机会",
+      "stock": "浙江荣泰 603119",
+      "entry": "强势涨停，关注明日溢价",
+      "risk": "高",
+      "potential": "涨停溢价"
+    }
+  ]
 }
