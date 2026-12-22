@@ -1,8 +1,8 @@
 {
-  "update_time": "2026-12-22 12:13",
+  "update_time": "2026-12-22 13:21",
   "market_status": "盘中",
   "sentiment": "极度低迷",
-  "limit_up_count": 38,
+  "limit_up_count": 0,
   "limit_down_count": 0,
   "indices": [
     {
@@ -21,116 +21,7 @@
       "change": -3.4
     }
   ],
-  "hot_sectors": [
-    {
-      "name": "汽车",
-      "count": 7,
-      "total_amount": "12.53亿"
-    },
-    {
-      "name": "军工",
-      "count": 2,
-      "total_amount": "18.88亿"
-    },
-    {
-      "name": "农化制品",
-      "count": 2,
-      "total_amount": "16.01亿"
-    },
-    {
-      "name": "调味发酵品Ⅱ",
-      "count": 2,
-      "total_amount": "6.25亿"
-    },
-    {
-      "name": "休闲食品",
-      "count": 2,
-      "total_amount": "4.86亿"
-    }
-  ],
-  "dragon_stocks": [
-    {
-      "name": "荣联科技",
-      "code": "002642",
-      "change": "+10.04%",
-      "amount": "36.52亿"
-    },
-    {
-      "name": "红太阳",
-      "code": "000525",
-      "change": "+9.98%",
-      "amount": "13.87亿"
-    },
-    {
-      "name": "一鸣食品",
-      "code": "605179",
-      "change": "+9.98%",
-      "amount": "10.46亿"
-    },
-    {
-      "name": "七一二",
-      "code": "603712",
-      "change": "+10.03%",
-      "amount": "10.34亿"
-    },
-    {
-      "name": "中晶科技",
-      "code": "003026",
-      "change": "+10.01%",
-      "amount": "10.04亿"
-    },
-    {
-      "name": "新疆火炬",
-      "code": "603080",
-      "change": "+10.00%",
-      "amount": "8.86亿"
-    },
-    {
-      "name": "奥普光电",
-      "code": "002338",
-      "change": "+9.99%",
-      "amount": "8.54亿"
-    },
-    {
-      "name": "英洛华",
-      "code": "000795",
-      "change": "+9.95%",
-      "amount": "7.74亿"
-    },
-    {
-      "name": "力鼎光电",
-      "code": "605118",
-      "change": "+9.99%",
-      "amount": "7.12亿"
-    },
-    {
-      "name": "融发核电",
-      "code": "002366",
-      "change": "+10.06%",
-      "amount": "5.73亿"
-    }
-  ],
-  "opportunities": [
-    {
-      "name": "打板机会",
-      "stock": "荣联科技 002642",
-      "entry": "强势涨停，关注明日溢价",
-      "risk": "高",
-      "potential": "涨停溢价"
-    },
-    {
-      "name": "打板机会",
-      "stock": "红太阳 000525",
-      "entry": "强势涨停，关注明日溢价",
-      "risk": "高",
-      "potential": "涨停溢价"
-    },
-    {
-      "name": "打板机会",
-      "stock": "一鸣食品 605179",
-      "entry": "强势涨停，关注明日溢价",
-      "risk": "高",
-      "potential": "涨停溢价"
-    }
-  ]
+  "hot_sectors": [],
+  "dragon_stocks": [],
+  "opportunities": []
 }
