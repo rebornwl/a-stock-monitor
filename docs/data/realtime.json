@@ -1,26 +1,10 @@
 {
-  "update_time": "2026-12-25 11:51",
+  "update_time": "2026-12-25 12:57",
   "market_status": "盘中",
-  "sentiment": "极度低迷",
+  "sentiment": "中性",
   "limit_up_count": 31,
   "limit_down_count": 0,
-  "indices": [
-    {
-      "name": "上证指数",
-      "price": "3557.74",
-      "change": -0.72
-    },
-    {
-      "name": "深证成指",
-      "price": "10310.05",
-      "change": -1.6
-    },
-    {
-      "name": "创业板",
-      "price": "2189.33",
-      "change": -2.18
-    }
-  ],
+  "indices": [],
   "hot_sectors": [
     {
       "name": "数字经济",
