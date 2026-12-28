@@ -1,11 +1,136 @@
 {
-  "update_time": "2026-12-28 08:43",
-  "market_status": "休市",
+  "update_time": "2026-12-28 09:38",
+  "market_status": "盘中",
   "sentiment": "中性",
-  "limit_up_count": 0,
+  "limit_up_count": 54,
   "limit_down_count": 0,
-  "indices": [],
-  "hot_sectors": [],
-  "dragon_stocks": [],
-  "opportunities": []
+  "indices": [
+    {
+      "name": "上证指数",
+      "price": "3553.67",
+      "change": -0.11
+    },
+    {
+      "name": "深证成指",
+      "price": "10274.88",
+      "change": -0.34
+    },
+    {
+      "name": "创业板",
+      "price": "2194.4",
+      "change": 0.23
+    }
+  ],
+  "hot_sectors": [
+    {
+      "name": "IT服务Ⅱ",
+      "count": 4,
+      "total_amount": "40.71亿"
+    },
+    {
+      "name": "通用设备",
+      "count": 4,
+      "total_amount": "34.29亿"
+    },
+    {
+      "name": "专用设备",
+      "count": 4,
+      "total_amount": "7.17亿"
+    },
+    {
+      "name": "通信",
+      "count": 3,
+      "total_amount": "38.39亿"
+    },
+    {
+      "name": "消费",
+      "count": 3,
+      "total_amount": "22.43亿"
+    }
+  ],
+  "dragon_stocks": [
+    {
+      "name": "神州信息",
+      "code": "000555",
+      "change": "+10.04%",
+      "amount": "30.43亿"
+    },
+    {
+      "name": "秦川机床",
+      "code": "000837",
+      "change": "+10.01%",
+      "amount": "27.77亿"
+    },
+    {
+      "name": "永鼎股份",
+      "code": "600105",
+      "change": "+10.01%",
+      "amount": "25.25亿"
+    },
+    {
+      "name": "天融信",
+      "code": "002212",
+      "change": "+10.04%",
+      "amount": "24.06亿"
+    },
+    {
+      "name": "国光电器",
+      "code": "002045",
+      "change": "+10.03%",
+      "amount": "20.89亿"
+    },
+    {
+      "name": "大金重工",
+      "code": "002487",
+      "change": "+10.02%",
+      "amount": "11.00亿"
+    },
+    {
+      "name": "榕基软件",
+      "code": "002474",
+      "change": "+9.98%",
+      "amount": "9.31亿"
+    },
+    {
+      "name": "安妮股份",
+      "code": "002235",
+      "change": "+10.06%",
+      "amount": "9.12亿"
+    },
+    {
+      "name": "通鼎互联",
+      "code": "002491",
+      "change": "+10.01%",
+      "amount": "8.76亿"
+    },
+    {
+      "name": "善水科技",
+      "code": "301190",
+      "change": "+19.98%",
+      "amount": "8.29亿"
+    }
+  ],
+  "opportunities": [
+    {
+      "name": "打板机会",
+      "stock": "神州信息 000555",
+      "entry": "强势涨停，关注明日溢价",
+      "risk": "高",
+      "potential": "涨停溢价"
+    },
+    {
+      "name": "打板机会",
+      "stock": "秦川机床 000837",
+      "entry": "强势涨停，关注明日溢价",
+      "risk": "高",
+      "potential": "涨停溢价"
+    },
+    {
+      "name": "打板机会",
+      "stock": "永鼎股份 600105",
+      "entry": "强势涨停，关注明日溢价",
+      "risk": "高",
+      "potential": "涨停溢价"
+    }
+  ]
 }
