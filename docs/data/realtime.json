@@ -1,11 +1,120 @@
 {
-  "update_time": "2027-01-01 09:36",
+  "update_time": "2027-01-01 10:39",
   "market_status": "盘中",
   "sentiment": "中性",
-  "limit_up_count": 0,
+  "limit_up_count": 55,
   "limit_down_count": 0,
   "indices": [],
-  "hot_sectors": [],
-  "dragon_stocks": [],
-  "opportunities": []
+  "hot_sectors": [
+    {
+      "name": "数字经济",
+      "count": 12,
+      "total_amount": "110.37亿"
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "count": 8,
+      "total_amount": "132.45亿"
+    },
+    {
+      "name": "汽车",
+      "count": 4,
+      "total_amount": "36.84亿"
+    },
+    {
+      "name": "计算机设备",
+      "count": 4,
+      "total_amount": "22.53亿"
+    },
+    {
+      "name": "军工",
+      "count": 3,
+      "total_amount": "17.94亿"
+    }
+  ],
+  "dragon_stocks": [
+    {
+      "name": "网宿科技",
+      "code": "300017",
+      "change": "+19.99%",
+      "amount": "58.03亿"
+    },
+    {
+      "name": "洛阳钼业",
+      "code": "603993",
+      "change": "+10.03%",
+      "amount": "53.09亿"
+    },
+    {
+      "name": "紫光股份",
+      "code": "000938",
+      "change": "+10.02%",
+      "amount": "40.80亿"
+    },
+    {
+      "name": "奇安信-U",
+      "code": "688561",
+      "change": "+20.01%",
+      "amount": "30.66亿"
+    },
+    {
+      "name": "N宇隆",
+      "code": "301698",
+      "change": "+330.57%",
+      "amount": "23.49亿"
+    },
+    {
+      "name": "模塑科技",
+      "code": "000700",
+      "change": "+10.00%",
+      "amount": "20.32亿"
+    },
+    {
+      "name": "宁波东力",
+      "code": "002164",
+      "change": "+10.01%",
+      "amount": "17.26亿"
+    },
+    {
+      "name": "藏格矿业",
+      "code": "000408",
+      "change": "+10.00%",
+      "amount": "16.87亿"
+    },
+    {
+      "name": "迪普科技",
+      "code": "300768",
+      "change": "+20.01%",
+      "amount": "16.08亿"
+    },
+    {
+      "name": "同有科技",
+      "code": "300302",
+      "change": "+19.98%",
+      "amount": "13.29亿"
+    }
+  ],
+  "opportunities": [
+    {
+      "name": "打板机会",
+      "stock": "网宿科技 300017",
+      "entry": "强势涨停，关注明日溢价",
+      "risk": "高",
+      "potential": "涨停溢价"
+    },
+    {
+      "name": "打板机会",
+      "stock": "洛阳钼业 603993",
+      "entry": "强势涨停，关注明日溢价",
+      "risk": "高",
+      "potential": "涨停溢价"
+    },
+    {
+      "name": "打板机会",
+      "stock": "紫光股份 000938",
+      "entry": "强势涨停，关注明日溢价",
+      "risk": "高",
+      "potential": "涨停溢价"
+    }
+  ]
 }
